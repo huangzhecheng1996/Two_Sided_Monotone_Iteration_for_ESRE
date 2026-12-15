@@ -12,7 +12,7 @@ Companion repository for the paper:
 Core training scripts require `torch` (PyTorch 1.13+ for `weights_only` checkpoint loading support), `numpy`, and `pandas`. Running the evaluation and plotting notebooks requires `matplotlib` and `jupyter`.
 
 
-All 11 pretrained `.pt` checkpoint files (`lower_bsde1_checkpoint.pt` – `lower_bsde5_checkpoint.pt`, `upper_bsde1_checkpoint.pt` – `upper_bsde5_checkpoint.pt`, and `orig_esre_bsde_checkpoint.pt`) are hosted in **GitHub Releases** assets due to file size limits. Download them and place them under `benchmarks/` for running out-of-sample checkpoint evaluations.
+All 11 pretrained `.pt` checkpoint files (`lower_bsde1_checkpoint.pt` – `lower_bsde5_checkpoint.pt`, `upper_bsde1_checkpoint.pt` – `upper_bsde5_checkpoint.pt`, and `orig_esre_bsde_checkpoint.pt`) are hosted in **GitHub Releases** assets due to file size limits. Download them and place them under `checkpoints_and_evaluation/` for running out-of-sample checkpoint evaluations.
 
 To reproduce training convergence plots and out-of-sample evaluations using the notebooks in `checkpoints_and_evaluation/`:
 
