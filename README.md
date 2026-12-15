@@ -14,10 +14,10 @@ Core training scripts require `torch` (PyTorch 1.13+ for `weights_only` checkpoi
 
 All 11 pretrained `.pt` checkpoint files (`lower_bsde1_checkpoint.pt` – `lower_bsde5_checkpoint.pt`, `upper_bsde1_checkpoint.pt` – `upper_bsde5_checkpoint.pt`, and `orig_esre_bsde_checkpoint.pt`) are hosted in **GitHub Releases** assets due to file size limits. Download them and place them under `benchmarks/` for running out-of-sample checkpoint evaluations.
 
-To reproduce training convergence plots and out-of-sample evaluations using the notebooks in `benchmarks/`:
+To reproduce training convergence plots and out-of-sample evaluations using the notebooks in `checkpoints_and_evaluation/`:
 
-- `benchmarks/plot_histories.ipynb`
-- `benchmarks/oos_evaluate_checkpoints.ipynb`
+- `checkpoints_and_evaluation/plot_histories.ipynb`
+- `checkpoints_and_evaluation/oos_evaluate_checkpoints.ipynb`
 
 ---
 
